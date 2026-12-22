@@ -35,6 +35,7 @@ refreshes the materialized views and clears out the old telemetry.
 ### station-process
 
 Uses the exports context file from sharepoint to update the stations in the database.
+Rows with only blank fields are skipped and counted in the logs. Files with no remaining station rows, including empty, whitespace-only and header-only files, are rejected before updating the database or publishing station objects.
 
 ## Local development
 
